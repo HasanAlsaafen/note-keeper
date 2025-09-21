@@ -51,15 +51,17 @@
   padding: 2em;
 }
 .note {
-  background-color: tomato;
-  color: white;
+  background-color: rgba(255, 0, 0, 0.5);
   border-radius: 0.75em;
   padding: 1em;
-  box-shadow: 4px 4px 10px rgba(156, 151, 151, 0.4);
+  box-shadow: 4px 4px 10px rgba(147, 143, 143, 0.4);
 }
 .created-at {
   display: block;
   margin-top: 1em;
-  padding: 0.25em;
-  background-color: rgba(156, 151, 151, 0.6);
+  padding: 0.35em;
+  background-color: rgba(105, 104, 104, 0.4);
+  border-radius: 1em;
+  color: white;
+  width: fit-content;
 }

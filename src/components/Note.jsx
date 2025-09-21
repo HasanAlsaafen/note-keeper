@@ -1,9 +1,9 @@
-export default function Note() {
+export default function Note({ title, content, createdAt, color }) {
   return (
-    <article className="note">
-      <h3>Hello </h3>
-      <p>Yes</p>
-      <span className="created-at">2025-09-21</span>
+    <article className="note" style={{ backgroundColor: color }}>
+      <h3>{title} </h3>
+      <p>{content}</p>
+      <span className="created-at">{createdAt}</span>
     </article>
   );
 }
