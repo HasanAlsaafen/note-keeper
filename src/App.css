@@ -1,0 +1,65 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.header {
+  display: flex;
+  gap: 6em;
+  padding: 16px;
+  border-bottom: 1px solid rgba(87, 84, 84, 0.4);
+}
+.header div {
+  width: 60%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+.header input {
+  width: 100%;
+  border: 0;
+  background-color: rgba(156, 151, 151, 0.4);
+  padding: 1em;
+  border-radius: 0.5em;
+  padding-left: 2em;
+  box-shadow: 0 0 42x rgba(156, 151, 151, 0.4);
+}
+.search-icon {
+  position: relative;
+  z-index: 1;
+  font-size: large;
+  top: 27%;
+  color: gray;
+  left: 1.25em;
+}
+.main {
+  display: flex;
+  flex-direction: column;
+}
+.main input {
+  align-self: flex-end;
+  margin: 2em;
+  width: 30em;
+  border: 0;
+  padding: 1em;
+  box-shadow: 0px 2px 4px rgba(156, 151, 151, 0.4);
+}
+.notes-section {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 2em;
+}
+.note {
+  background-color: tomato;
+  color: white;
+  border-radius: 0.75em;
+  padding: 1em;
+  box-shadow: 4px 4px 10px rgba(156, 151, 151, 0.4);
+}
+.created-at {
+  display: block;
+  margin-top: 1em;
+  padding: 0.25em;
+  background-color: rgba(156, 151, 151, 0.6);
+}
