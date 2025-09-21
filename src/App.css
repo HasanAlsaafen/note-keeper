@@ -65,3 +65,44 @@
   color: white;
   width: fit-content;
 }
+.trash-icon {
+  position: relative;
+  left: 90%;
+}
+.dialog {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  background: white;
+  padding: 2em;
+  justify-content: center;
+  align-items: center;
+  gap: 1em;
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform: translate(-50%, 50%);
+  border-radius: 1em;
+  box-shadow: 0 0 4px rgba(147, 143, 143, 0.4);
+}
+.buttons {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 16px;
+}
+.delete-confirm-btn {
+  border: 0;
+  padding: 0.75em;
+  background-color: black;
+  color: white;
+  font-size: large;
+  border-radius: 2em;
+}
+.discard-btn {
+  border: 0;
+  padding: 0.75em;
+  background-color: tomato;
+  color: white;
+  font-size: large;
+  border-radius: 2em;
+}
