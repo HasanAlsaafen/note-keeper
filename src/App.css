@@ -37,8 +37,17 @@
   flex-direction: column;
 }
 .main input {
+  width: 100%;
+  border: 0;
+  padding: 1em;
+  box-shadow: 0px 2px 4px rgba(156, 151, 151, 0.4);
+}
+.main form {
   align-self: flex-end;
   margin: 2em;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
   width: 30em;
   border: 0;
   padding: 1em;
@@ -51,15 +60,75 @@
   padding: 2em;
 }
 .note {
-  background-color: tomato;
-  color: white;
+  background-color: rgba(255, 0, 0, 0.5);
   border-radius: 0.75em;
   padding: 1em;
-  box-shadow: 4px 4px 10px rgba(156, 151, 151, 0.4);
+  box-shadow: 4px 4px 10px rgba(147, 143, 143, 0.4);
 }
 .created-at {
   display: block;
   margin-top: 1em;
-  padding: 0.25em;
-  background-color: rgba(156, 151, 151, 0.6);
+  padding: 0.35em;
+  background-color: rgba(105, 104, 104, 0.4);
+  border-radius: 1em;
+  color: white;
+  width: fit-content;
+}
+.trash-icon {
+  position: relative;
+  left: 90%;
+}
+.dialog {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  background: white;
+  padding: 2em;
+  justify-content: center;
+  align-items: center;
+  gap: 1em;
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform: translate(-50%, 50%);
+  border-radius: 1em;
+  box-shadow: 0 0 4px rg;
+}
+.buttons {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 16px;
+}
+.delete-confirm-btn {
+  border: 0;
+  padding: 0.75em;
+  background-color: black;
+  color: white;
+  font-size: large;
+  border-radius: 2em;
+}
+.add-btn {
+  border: 0;
+  padding: 0.75em;
+  background-color: black;
+  color: white;
+  font-size: large;
+  border-radius: 2em;
+}
+.discard-btn {
+  border: 0;
+  padding: 0.75em;
+  background-color: tomato;
+  color: white;
+  font-size: large;
+  border-radius: 2em;
+}
+.form {
+  position: absolute;
+  left: 50%;
+  bottom: 50%;
+  transform: translate(-50%, 50%);
+  background: white;
+  box-shadow: 0 0 4px rgba(156, 151, 151, 0.4);
+  border-radius: 1em;
 }
