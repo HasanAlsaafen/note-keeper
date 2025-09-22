@@ -1,10 +1,22 @@
 import { FaRegTrashAlt } from "react-icons/fa";
 import { useState } from "react";
 
-export default function Note({ setId, title, content, createdAt, color, id }) {
+export default function Note({
+  setIdForm,
+  setId,
+  title,
+  content,
+  createdAt,
+  color,
+  id,
+}) {
   const [hover, setHover] = useState(false);
   return (
     <article
+      onClick={(e) => {
+        e.stopPropagation();
+        setIdForm(id);
+      }}
       onMouseEnter={() => {
         setHover(true);
       }}

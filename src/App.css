@@ -37,8 +37,17 @@
   flex-direction: column;
 }
 .main input {
+  width: 100%;
+  border: 0;
+  padding: 1em;
+  box-shadow: 0px 2px 4px rgba(156, 151, 151, 0.4);
+}
+.main form {
   align-self: flex-end;
   margin: 2em;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
   width: 30em;
   border: 0;
   padding: 1em;
@@ -83,7 +92,7 @@
   left: 50%;
   transform: translate(-50%, 50%);
   border-radius: 1em;
-  box-shadow: 0 0 4px rgba(147, 143, 143, 0.4);
+  box-shadow: 0 0 4px rg;
 }
 .buttons {
   display: flex;
@@ -98,6 +107,14 @@
   font-size: large;
   border-radius: 2em;
 }
+.add-btn {
+  border: 0;
+  padding: 0.75em;
+  background-color: black;
+  color: white;
+  font-size: large;
+  border-radius: 2em;
+}
 .discard-btn {
   border: 0;
   padding: 0.75em;
@@ -105,4 +122,13 @@
   color: white;
   font-size: large;
   border-radius: 2em;
+}
+.form {
+  position: absolute;
+  left: 50%;
+  bottom: 50%;
+  transform: translate(-50%, 50%);
+  background: white;
+  box-shadow: 0 0 4px rgba(156, 151, 151, 0.4);
+  border-radius: 1em;
 }
